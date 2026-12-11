@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#282828">
+<title>사설 브리핑 2026-12-12</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+@font-face{font-family:"RIDIBatang";src:local("RIDIBatang"),local("리디바탕"),url("fonts/RIDIBatang.woff2") format("woff2");font-display:swap}
+:root{
+  --ink:#191919; --bar:#282828; --accent:#FF5533; --maroon:#8A3A44;
+  --box:#F2F2F2; --line:#E7E7E7; --chip:#333; --hl:#FFE9E3;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:#fff; color:var(--ink);
+  font-family:Pretendard,"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  -webkit-text-size-adjust:100%; -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+
+/* 상단 바 */
+.top{position:sticky;top:0;z-index:60;background:var(--bar);color:#fff;height:60px;
+     display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.brand{font-family:Georgia,"Times New Roman","Nanum Myeongjo","AppleMyungjo",serif;
+       font-size:25px;font-weight:700;letter-spacing:-.02em;text-decoration:none;color:#fff;white-space:nowrap}
+.top .go{font:inherit;font-size:14px;font-weight:500;color:#fff;background:#3a3a3a;border:0;
+         border-radius:4px;padding:8px 12px;min-height:0;cursor:pointer;text-decoration:none}
+.prog{position:sticky;top:60px;z-index:59;height:4px;background:#e9dcde}
+.prog i{display:block;height:100%;width:0;background:var(--maroon);transition:width .25s}
+
+/* 머리 */
+.wrap{max-width:660px;margin:0 auto;padding:0 20px}
+.tabs{display:flex;align-items:flex-end;gap:2px;margin-top:56px;border-bottom:4px solid var(--ink)}
+.tab{font-size:16px;line-height:24px;padding:12px 16px;border-radius:8px 8px 0 0;margin-bottom:-1px}
+.tab.on{background:var(--ink);color:var(--accent);font-weight:700}
+.tab.off{background:var(--box);color:#b9b9b9;font-weight:500}
+h1{font-size:40px;line-height:54px;font-weight:700;letter-spacing:-.01px;margin:0;padding:36px 0 0;word-break:keep-all}
+.meta{display:flex;align-items:center;gap:12px;font-size:13px;line-height:19.5px;margin:40px 0 14px;flex-wrap:wrap}
+.meta .bar{width:1px;height:12px;background:var(--ink)}
+.meta .c{color:#3cb55e;font-weight:500}
+.bio{background:var(--box);border-radius:4px;padding:15px 25px;font-size:13px;line-height:24.7px;color:#282828;word-break:keep-all}
+.rule{border:0;border-top:1px solid #d9d9d9;margin:12px 0 0}
+
+/* 본문 */
+article{padding-top:36px}
+.spk{display:flex;align-items:center;margin:28px 0 30px}
+.spk:first-child{margin-top:0}
+.av{width:60px;height:60px;flex:none;border-radius:50%;border:2px solid var(--ink);
+    display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700}
+.ln{width:172px;max-width:45%;height:2px;background:var(--ink)}
+.body{padding-left:40px}
+.who{font-size:18px;line-height:34.2px;font-weight:700;margin:0 0 36px}
+p.t{font-size:18px;line-height:34.2px;letter-spacing:-.2px;margin:0 0 36px;word-break:keep-all;overflow-wrap:break-word}
+.s{cursor:pointer;border-radius:3px;padding:2px 0;transition:background .15s;
+   -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.s:hover{background:#f4f4f4}
+.s.on{background:var(--hl)}
+
+/* 어두운 끝단 */
+.dark{background:var(--ink);color:#fff;padding:34px 20px 150px;margin-top:60px;text-align:center}
+.dark h2{font-size:24px;line-height:34px;font-weight:700;margin:0 0 34px;word-break:keep-all}
+.dark h2 em{font-style:normal;color:var(--accent)}
+.chips{max-width:520px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 10px}
+.chips a{background:var(--chip);color:#fff;font-size:16px;font-weight:500;padding:8px 20px;
+         border-radius:999px;text-decoration:none}
+.chips a:hover{background:#444}
+.dark small{display:block;font-size:13px;color:#8f8f8f}
+.rest .bar,.rest article,.rest .rule,.rest .meta,.rest .prog,.rest #tab2{display:none}
+.rest .dark{padding-bottom:34px}
+.rest h1{padding-bottom:26px}
+
+/* 재생 바 */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:#fff;z-index:70;
+     padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(0,0,0,.18)}
+.bar .in{max-width:620px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:15px;font-weight:500;border:0;background:var(--chip);color:#fff;
+       border-radius:999px;padding:9px 16px;cursor:pointer;min-height:40px}
+button:active{transform:scale(.97)}
+button.main{background:var(--accent);color:#fff;font-weight:700;min-width:96px}
+button.vp{font-size:14px;padding:7px 16px;min-height:36px}
+button.vp.sel{background:#fff;color:var(--ink);font-weight:700}
+#vpick .lb{font-size:13px;color:#a9a9a9;margin-right:2px}
+select{font:inherit;font-size:14px;padding:9px 10px;border-radius:999px;border:0;
+       background:var(--chip);color:#fff;max-width:46vw}
+.minfo{font-size:12.5px;color:#a9a9a9;display:flex;justify-content:space-between;gap:10px}
+.warn{display:none;background:#fff3d6;color:#5d4500;border-radius:6px;padding:9px 12px;font-size:13px;line-height:1.6}
+.warn.show{display:block}
+
+@media (max-width:640px){
+  .top{height:56px;padding:0 16px}
+  .prog{top:56px}
+  .brand{font-size:22px}
+  .tabs{margin-top:28px}
+  h1{font-size:32px;line-height:44px;padding-top:24px}
+  .meta{margin-top:28px}
+  .bio{padding:14px 18px}
+  .dark{padding-bottom:96px}
+  /* 재생 바 한 줄: 재생 · 이전 · 다음 · 성우 둘 · 속도 */
+  .bar{padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+  .bar .in{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px}
+  .bar .row{display:contents}
+  .warn{flex:0 0 100%;order:0}
+  #play,#prev,#next{order:1}
+  #vpick > *{order:2}
+  #rate{order:3;margin-left:auto}
+  #play{min-width:0;width:44px;height:44px;padding:0;font-size:0}
+  #play::before{content:attr(data-ic);font-size:17px}
+  #prev,#next{width:36px;height:36px;min-height:0;padding:0;font-size:13px}
+  button.vp{padding:0 11px;height:36px;min-height:0;font-size:13.5px}
+  #rate{padding:0 6px;height:36px;font-size:13px;max-width:none}
+  #vpick .lb,.minfo{display:none}
+}
+
+
+/* ---- 재생 바는 위쪽에 둔다 ----
+   화면 오른쪽 아래에는 Netlify 배지(64px)가 떠서 아래쪽 버튼을 가린다. */
+:root{--top-h:60px;--bar-h:56px}
+.bar{position:sticky;top:var(--top-h);bottom:auto;z-index:59;box-shadow:none;
+     padding:8px 24px;border-top:1px solid #3a3a3a;min-height:var(--bar-h)}
+.bar .in{max-width:620px;flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px}
+.bar .row{display:contents}
+.warn{flex:0 0 100%;order:0}
+#play,#prev,#next{order:1}
+#vpick > *{order:2}
+#rate{order:3}
+.minfo{order:4;margin-left:auto;display:block}
+#vnow{display:none}
+#play{min-width:0;width:40px;height:40px;min-height:0;padding:0;font-size:0}
+#play::before{content:attr(data-ic);font-size:15px}
+#prev,#next{width:36px;height:36px;min-height:0;padding:0;font-size:13px}
+button.vp{padding:0 14px;height:36px;min-height:0;font-size:14px}
+#rate{padding:0 8px;height:36px;font-size:13.5px}
+.prog{top:calc(var(--top-h) + var(--bar-h))}
+.dark{padding-bottom:98px}
+.rest .dark{padding-bottom:98px}
+@media (max-width:640px){
+  :root{--top-h:56px;--bar-h:52px}
+  .bar{padding:8px 12px}
+  .bar .in{gap:6px}
+  #vpick .lb{display:none}
+  button.vp{padding:0 11px;font-size:13.5px}
+  .minfo{display:none}      /* 좁은 화면에선 시간 표시가 줄을 넘긴다. 진행선이 대신한다 */
+  #rate{margin-left:0}
+}
+
+/* ---- 본문은 리디바탕, 의미 단위(구문)마다 줄을 바꾼다 ---- */
+p.t{font-family:"RIDIBatang","Nanum Myeongjo","AppleMyungjo",serif;letter-spacing:-.1px;line-height:33px;margin-bottom:34px}
+.s{display:block;margin:0 -8px 9px;padding:2px 8px;border-radius:5px}
+.s:last-child{margin-bottom:0}
+.ph{display:block;padding-left:1.1em;text-indent:-1.1em;text-wrap:balance}      /* 화면이 좁아 넘어간 줄은 들여 쓴다 */
+@media (max-width:640px){
+  .body{padding-left:18px}
+  p.t{font-size:17.5px;line-height:31px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">사설 브리핑</a>
+</header>
+<div class="bar">
+  <div class="in">
+    <div class="warn" id="warn"></div>
+    <div class="row" id="vpick"></div>
+    <div class="row">
+      <button class="main" id="play" data-ic="▶">▶ 재생</button>
+      <button id="prev" title="이전 문장">◀</button>
+      <button id="next" title="다음 문장">▶</button>
+      <select id="rate" aria-label="속도">
+        <option value="0.8">0.8배</option>
+        <option value="0.9">0.9배</option>
+        <option value="1" selected>1.0배</option>
+        <option value="1.1">1.1배</option>
+        <option value="1.25">1.25배</option>
+        <option value="1.5">1.5배</option>
+      </select>
+    </div>
+    <div class="minfo"><span id="pos">—</span><span id="vnow"></span></div>
+  </div>
+</div>
+<div class="prog"><i id="pbar"></i></div>
+
+<div class="wrap">
+  <div class="tabs"><span class="tab on">오늘의 브리핑</span><span class="tab off" id="tab2"></span></div>
+  <h1 id="h1"></h1>
+  <div class="meta"><span id="papers"></span><span class="bar"></span><span class="c" id="mins"></span><span id="date"></span></div>
+  <div class="bio" id="bio"></div>
+  <hr class="rule">
+  <article id="doc"></article>
+</div>
+
+<section class="dark" id="past">
+  <small>문장을 누르면 그 자리부터 들려 드립니다</small>
+</section>
+
+<script>
+const DATA = {"date": "2026-12-12", "dateLabel": "2026년 12월 12일 토요일", "count": 12, "key": "briefing:2026-12-12", "sections": [{"title": "오늘의 의제", "paras": [["12월 12일 토요일의 사설 브리핑입니다.", "오늘 다섯 신문이 함께 다룬 의제는 두 가지입니다."], ["첫째, 이재명 대통령 국정 지지율이 취임 후 최저인 35%로 떨어진 일을 경향신문·동아일보·중앙일보가 다뤘습니다(3편).", "세 신문 모두 한준호 행정안전부 장관 후보자의 경력 과장 논란과 대법원장 탄핵을 하락 원인으로 짚었고,", "동아일보와 중앙일보는 한 후보자 인사부터 바로잡으라고,", "경향신문은 한 후보자를 감싸는 여당이 민심에 귀를 닫았다고 비판해 결이 같습니다."], ["둘째, 조희대 대법원장 탄핵심판을 경향신문과 조선일보가 다뤘습니다(3편).", "두 신문 모두 헌법재판소에 신속한 결론을 주문했지만,", "경향신문은 양측 모두 헌재 독립성을 존중하라고 당부한 반면 조선일보는 탄핵 자체를 사법부 장악을 노린 폭거로 규정하고 대학가", "시국선언에도 힘을 실어 입장이 갈립니다."], ["이 밖에 네이버 새벽배송과 노동자 건강권, 토스트 가게 영상이 준 위로, 국가교육위원회 해체 여론, 대한적십자사 회장 재선출,", "일본의 비핵 3원칙 완화, 국민성장펀드의 대기업 쏠림이 각각 한 편씩 다뤄졌습니다."]], "ph": [[["12월 12일 토요일의 사설 브리핑입니다."], ["오늘 다섯 신문이 함께 다룬 의제는 두 가지입니다."]], [["첫째, 이재명 대통령 국정 지지율이", "취임 후 최저인 35%로 떨어진 일을", "경향신문·동아일보·중앙일보가 다뤘습니다(3편)."], ["세 신문 모두 한준호 행정안전부 장관 후보자의 경력", "과장 논란과 대법원장 탄핵을 하락 원인으로 짚었고,"], ["동아일보와 중앙일보는", "한 후보자 인사부터 바로잡으라고,"], ["경향신문은", "한 후보자를 감싸는", "여당이 민심에 귀를 닫았다고", "비판해 결이 같습니다."]], [["둘째, 조희대 대법원장 탄핵심판을 경향신문과", "조선일보가 다뤘습니다(3편)."], ["두 신문 모두 헌법재판소에 신속한 결론을 주문했지만,"], ["경향신문은", "양측 모두 헌재 독립성을 존중하라고", "당부한 반면 조선일보는 탄핵 자체를", "사법부 장악을 노린 폭거로 규정하고 대학가"], ["시국선언에도 힘을 실어", "입장이 갈립니다."]], [["이 밖에 네이버 새벽배송과", "노동자 건강권,", "토스트 가게 영상이 준 위로,", "국가교육위원회 해체 여론,", "대한적십자사 회장 재선출,"], ["일본의 비핵 3원칙 완화,", "국민성장펀드의 대기업 쏠림이 각각 한 편씩 다뤄졌습니다."]]]}, {"title": "경향신문", "paras": [["경향신문은 네이버가 새벽배송 시장에 뛰어드는 데 대해 배송노동자의 건강권 대책부터 마련하라고 요구합니다.", "네이버는 1조원을 들여 물류센터를 짓고 내년 말까지 서울 전역에서 새벽배송을 하겠다고 밝혔습니다.", "신문은 쿠팡에서 잇단 과로사가 있었는데도 정부의 야간노동 보호 방안이 강제력 없는 권고안인 데다 개인사업자 신분인 배송기사는 보호", "대상에서 빠져 있다는 점을 짚습니다.", "물류를 외부에 위탁하는 구조라 노동조건이 더 열악해지고 사고 때 책임 떠넘기기가 생길 수 있다는 우려도 덧붙였습니다."], ["또한 최저 국정 지지율에도 집권 여당이 민심에 귀를 닫고 있다고 강하게 비판합니다.", "대통령 지지율이 35%, 민주당 지지도가 34%로 정부 출범 후 최저로 떨어졌는데도 민주당은 한준호 후보자 감싸기에 급급하다는 것입니다.", "한 후보자가 청문회에서 \"기억나지 않는다\"로 일관했는데도 김민석 대표가 의혹을 소상히 설명했다고 평가하고 신상 털기를 거론한 것은", "본질을 벗어났다고 지적합니다.", "부적합 응답이 54%로 적합의 세 배가 넘는다는 점을 들며, 민생과 개혁을 위해 초심으로 돌아가라고 주문했습니다."], ["이어 대법원장 탄핵심판에 대해서는 헌법재판소가 엄정한 심리로 신속하게 결론을 내야 한다고 말합니다.", "심리 기간 180일의 끝은 내년 6월 8일인데 조 대법원장은 그 전인 6월 5일 정년을 맞는다는 점을 짚었습니다.", "헌정사상 초유의 사건으로 극심한 갈등이 우려되는 만큼 쟁점을 조기에 정리해 집중 심리하되,", "양측에 충분한 입증과 반론 기회를 보장해야 한다는 것이 이 신문의 판단입니다.", "탄핵을 주도한 범여권과 반대하는 야당 모두 헌재의 독립성을 존중하고 여론전을 자제하라고 당부했습니다."]], "ph": [[["경향신문은", "네이버가 새벽배송 시장에 뛰어드는 데 대해", "배송노동자의 건강권 대책부터 마련하라고 요구합니다."], ["네이버는", "1조원을 들여 물류센터를 짓고 내년 말까지", "서울 전역에서 새벽배송을 하겠다고 밝혔습니다."], ["신문은 쿠팡에서 잇단 과로사가", "있었는데도 정부의 야간노동 보호 방안이", "강제력 없는 권고안인 데다 개인사업자 신분인 배송기사는 보호"], ["대상에서 빠져 있다는 점을 짚습니다."], ["물류를 외부에 위탁하는 구조라 노동조건이", "더 열악해지고 사고 때", "책임 떠넘기기가 생길 수 있다는 우려도 덧붙였습니다."]], [["또한 최저 국정 지지율에도", "집권 여당이 민심에", "귀를 닫고 있다고", "강하게 비판합니다."], ["대통령 지지율이 35%,", "민주당 지지도가 34%로", "정부 출범 후 최저로", "떨어졌는데도 민주당은", "한준호 후보자 감싸기에 급급하다는 것입니다."], ["한 후보자가 청문회에서 \"기억나지 않는다\"로", "일관했는데도 김민석 대표가", "의혹을 소상히 설명했다고", "평가하고 신상 털기를 거론한 것은"], ["본질을 벗어났다고 지적합니다."], ["부적합 응답이 54%로", "적합의 세 배가 넘는다는 점을 들며,", "민생과 개혁을 위해", "초심으로 돌아가라고 주문했습니다."]], [["이어 대법원장 탄핵심판에", "대해서는 헌법재판소가 엄정한 심리로", "신속하게 결론을 내야 한다고 말합니다."], ["심리 기간 180일의 끝은 내년 6월 8일인데", "조 대법원장은 그 전인 6월 5일 정년을 맞는다는 점을 짚었습니다."], ["헌정사상 초유의 사건으로 극심한 갈등이", "우려되는 만큼 쟁점을 조기에 정리해", "집중 심리하되,"], ["양측에 충분한 입증과", "반론 기회를 보장해야 한다는 것이 이 신문의 판단입니다."], ["탄핵을 주도한 범여권과 반대하는 야당 모두", "헌재의 독립성을 존중하고", "여론전을 자제하라고 당부했습니다."]]]}, {"title": "동아일보", "paras": [["동아일보는 토스트 가게 아르바이트생 시점의 15분짜리 영상이 조회수 2070만 회를 넘긴 일을 다뤘습니다.", "깨끗한 주방에서 묵묵히 토스트를 굽고 포장하는 손만 나오는, 화려한 편집 없는 영상입니다.", "그런데도 2만4000여 개의 댓글이 \"위로받았다\"고 반응했다는 점에 주목합니다.", "신문은 이 영상이 묵묵히 땀 흘리는 삶이 틀리지 않았다는 위로를 건넸다고 평가합니다."], ["같은 신문은 대통령 지지율이 취임 후 최저를 기록했다며 한준호 인사부터 바로잡으라고 촉구합니다.", "부정 평가가 54%에 이르고 무당층과 중도층마저 부정 쪽으로 기울었으며, 부정 이유로 인사와 대법원장 탄핵을 꼽은 비율이 늘었다는 점을 근거로 듭니다.", "이 대통령의 인사가 오래 함께 일한 가까운 사람들로 채워지면서 인재풀이 좁아지고 예스맨의 울타리에 갇혔다는 것이 이 신문의 진단입니다.", "부적격 판정을 받은 인사부터 서둘러 바로잡아야 추락을 막을 수 있다고 못박았습니다."], ["다른 사설에서는 교원 92%가 국가교육위원회 해체에 찬성했다는 조사 결과를 들어 국교위의 존재 이유를 묻습니다.", "국교위는 4년째 400억 원 넘는 예산을 쓰고도 중장기 교육발전계획 시안 발표를 다섯 번이나 미뤘다는 것입니다.", "위원 21명이 추천 집단의 정치 성향에 휘둘리기 쉬운 합의제 구조라 이견 조율이 한 번도 되지 않았다는 점도 짚습니다.", "이달 말 시안마저 알맹이 없이 나온다면 매년 100억 원 넘는 혈세로 조직을 유지할 필요가 있느냐는 목소리가 더 커질 것이라고 경고합니다."]], "ph": [[["동아일보는", "토스트 가게 아르바이트생 시점의 15분짜리 영상이", "조회수 2070만 회를 넘긴 일을 다뤘습니다."], ["깨끗한 주방에서 묵묵히 토스트를 굽고", "포장하는 손만 나오는,", "화려한 편집 없는 영상입니다."], ["그런데도 2만4000여 개의 댓글이 \"위로받았다\"고", "반응했다는 점에 주목합니다."], ["신문은 이 영상이 묵묵히 땀 흘리는 삶이 틀리지 않았다는", "위로를 건넸다고 평가합니다."]], [["같은 신문은", "대통령 지지율이 취임 후 최저를 기록했다며", "한준호 인사부터 바로잡으라고 촉구합니다."], ["부정 평가가 54%에 이르고", "무당층과 중도층마저 부정 쪽으로 기울었으며,", "부정 이유로 인사와", "대법원장 탄핵을 꼽은 비율이 늘었다는 점을", "근거로 듭니다."], ["이 대통령의 인사가", "오래 함께 일한 가까운 사람들로 채워지면서", "인재풀이 좁아지고", "예스맨의 울타리에 갇혔다는 것이 이 신문의 진단입니다."], ["부적격 판정을 받은 인사부터 서둘러", "바로잡아야 추락을 막을 수 있다고 못박았습니다."]], [["다른 사설에서는", "교원 92%가", "국가교육위원회 해체에 찬성했다는 조사 결과를", "들어 국교위의 존재 이유를 묻습니다."], ["국교위는", "4년째 400억 원 넘는 예산을 쓰고도", "중장기 교육발전계획 시안 발표를 다섯 번이나", "미뤘다는 것입니다."], ["위원 21명이 추천 집단의 정치 성향에", "휘둘리기 쉬운 합의제 구조라 이견 조율이", "한 번도 되지 않았다는 점도 짚습니다."], ["이달 말 시안마저 알맹이 없이 나온다면", "매년 100억 원 넘는 혈세로", "조직을 유지할 필요가 있느냐는", "목소리가 더 커질 것이라고 경고합니다."]]]}, {"title": "조선일보", "paras": [["조선일보는 대법원장 탄핵소추 직후 대학가에 쏟아진 시국선언에 힘을 싣습니다.", "고려대·연세대·한양대·중앙대·동아대·전북대 학생들이 \"삼권분립을 무너뜨렸다\"며 여권을 규탄했고, 개인 대자보는 \"무엇이 내란인가\"라고 물었습니다.", "2년 전 계엄을 규탄했던 동아대 총학생회도 이번에는 범여권의 탄핵소추권 남용을 규탄했다는 점을 짚었습니다.", "신문은 권력 입맛에 맞지 않는 판결을 했다고 대법원장을 쫓아내려는 것은 정의가 아니라는 학생들의 주장에 틀린 말이 없다고 평가합니다."], ["또한 대한적십자사가 인요한 교수 대신 이재정 전 통일부 장관을 회장으로 새로 뽑은 일을 두고,", "이 대통령은 이제 포용이라는 말을 꺼내지 말라고 비판합니다.", "인 교수는 의료 현장 경험과 북한 결핵 퇴치 활동 등으로 적임자였는데,", "민주당이 윤석열 전 대통령 탄핵에 참여하지 않았다는 이유로 반대하자 대통령이 반년 가까이 인준하지 않았다는 것입니다.", "그 탓에 국민의 적십자회비로 운영되는 인도주의 단체가 6개월 넘게 파행을 겪었다고 지적합니다.", "쓴소리를 하던 이석연 국민통합위원장 등이 물러난 사례도 덧붙였습니다."], ["이어 헌법재판소가 대법원장 탄핵심판을 최단시일 안에 결론 내야 한다고 주문합니다.", "이번 탄핵은 대통령 선거법 사건 파기환송 등 대법원 판결에 대한 보복이며, 사법부 독립과 삼권분립을 흔드는 의회 폭거라는 것이 이 신문의 판단입니다.", "탄핵 사유에 파면을 정당화할 중대한 위반이 없고 계엄 당일 부작위 주장은 사실관계도 법리도 맞지 않다는 점을 듭니다.", "대통령 탄핵 심판에 63일에서 111일이 걸렸던 만큼 이보다 훨씬 빨리 결론 낼 수 있다며,", "정년 퇴임 때까지 결정을 미루면 헌재가 역사적 오명을 쓸 것이라고 경고했습니다."]], "ph": [[["조선일보는", "대법원장 탄핵소추 직후 대학가에 쏟아진 시국선언에", "힘을 싣습니다."], ["고려대·연세대·한양대·중앙대·동아대·전북대 학생들이", "\"삼권분립을 무너뜨렸다\"며", "여권을 규탄했고,", "개인 대자보는 \"무엇이 내란인가\"라고 물었습니다."], ["2년 전 계엄을 규탄했던 동아대 총학생회도 이번에는", "범여권의 탄핵소추권 남용을 규탄했다는 점을 짚었습니다."], ["신문은 권력 입맛에 맞지 않는 판결을 했다고", "대법원장을 쫓아내려는 것은 정의가 아니라는 학생들의 주장에", "틀린 말이 없다고 평가합니다."]], [["또한 대한적십자사가 인요한 교수 대신 이재정", "전 통일부 장관을 회장으로", "새로 뽑은 일을 두고,"], ["이 대통령은", "이제 포용이라는 말을 꺼내지 말라고 비판합니다."], ["인 교수는", "의료 현장 경험과 북한 결핵 퇴치 활동 등으로 적임자였는데,"], ["민주당이 윤석열 전 대통령 탄핵에", "참여하지 않았다는 이유로", "반대하자 대통령이 반년 가까이 인준하지 않았다는 것입니다."], ["그 탓에 국민의 적십자회비로 운영되는 인도주의 단체가", "6개월 넘게 파행을 겪었다고 지적합니다."], ["쓴소리를 하던 이석연 국민통합위원장 등이 물러난 사례도 덧붙였습니다."]], [["이어 헌법재판소가 대법원장 탄핵심판을", "최단시일 안에 결론 내야 한다고 주문합니다."], ["이번 탄핵은", "대통령 선거법 사건 파기환송 등 대법원 판결에", "대한 보복이며,", "사법부 독립과 삼권분립을 흔드는 의회 폭거라는 것이 이", "신문의 판단입니다."], ["탄핵 사유에 파면을 정당화할 중대한 위반이 없고", "계엄 당일 부작위 주장은", "사실관계도 법리도", "맞지 않다는 점을 듭니다."], ["대통령 탄핵 심판에", "63일에서 111일이 걸렸던 만큼", "이보다 훨씬 빨리 결론 낼 수 있다며,"], ["정년 퇴임 때까지 결정을 미루면", "헌재가 역사적 오명을 쓸 것이라고 경고했습니다."]]]}, {"title": "중앙일보", "paras": [["중앙일보는 대통령 지지율 최저를 두고 탄핵과 한준호 인사에 민심이 돌아섰다고 진단합니다.", "지지율이 한 주 만에 5%포인트 떨어져 35%가 됐고, 가장 강력한 지원군이던 40~50대마저 40%대 초반에 그쳤다는 점을 듭니다.", "부정 평가 이유에 인사와 대법원장 탄핵이 새로 등장한 만큼, 여론을 등지고 밀어붙인 사안들이 발목을 잡았다는 것입니다.", "신문은 언론에 보도 무마를 요청한 일까지 드러난 한준호 후보자와,", "중국의 핵잠수함 보유 여부조차 몰랐던 강금실 국정원장 후보자의 지명을 철회하라고 요구합니다.", "아울러 다수 의석의 힘으로 밀어붙이는 일방통행식 국정운영 기조를 바꿔야 한다고 촉구했습니다."]], "ph": [[["중앙일보는", "대통령 지지율 최저를 두고", "탄핵과 한준호 인사에", "민심이 돌아섰다고 진단합니다."], ["지지율이 한 주 만에 5%포인트 떨어져", "35%가 됐고,", "가장 강력한 지원군이던 40~50대마저", "40%대 초반에 그쳤다는 점을 듭니다."], ["부정 평가 이유에 인사와", "대법원장 탄핵이 새로 등장한 만큼,", "여론을 등지고 밀어붙인 사안들이 발목을 잡았다는 것입니다."], ["신문은 언론에 보도 무마를 요청한 일까지", "드러난 한준호 후보자와,"], ["중국의 핵잠수함 보유 여부조차 몰랐던 강금실", "국정원장 후보자의 지명을 철회하라고 요구합니다."], ["아울러 다수 의석의 힘으로 밀어붙이는 일방통행식", "국정운영 기조를 바꿔야 한다고 촉구했습니다."]]]}, {"title": "한겨레신문", "paras": [["한겨레는 일본이 비핵 3원칙을 허물고 있다며 향후 움직임을 주시해야 한다고 말합니다.", "일본 정부는 긴급사태 때 핵무기를 탑재한 미군 함정의 기항을 허용하는 쪽으로 '반입하지 않는다'는 원칙을 완화하고,", "방위비를 GDP 3%대로 늘리며 핵잠수함 보유도 검토할 예정입니다.", "신문은 일본 안에서도 예외가 점점 넓어지고 일본 외교의 신뢰가 무너질 수 있다는 우려가 나온다는 점을 근거로 듭니다.", "역사 문제를 해결하지 못한 일본의 군비 확장을 경계할 수밖에 없다며, 내년 1월 한일 정상회담에서 우려를 분명히 전하라고 주문했습니다."], ["다른 사설에서는 출범 1년을 맞은 국민성장펀드의 대기업·반도체 쏠림을 바로잡아야 한다고 요구합니다.", "펀드는 올해 32조4천억원을 승인해 연간 목표를 넘겼지만,", "반도체와 인공지능이 전체 지원의 37%를 차지하고 저리대출의 81.6%가 대기업에 돌아갔다는 것입니다.", "현금만 214조원을 쌓아 둔 삼성전자가 승인액의 20%만 인출했다는 점을 들어,", "정책자금 없이도 투자할 수 있는 기업에 저리 자금을 대면 절실한 기업의 몫이 줄어든다고 지적합니다.", "내년에 지원 대상을 넓히겠다는 금융위 계획은 방향은 옳지만 계획에 그쳐서는 안 되며, 중소·벤처기업과 지역의 몫을 늘려야 한다고 강조했습니다."], ["여기까지 오늘자 사설브리핑 이었습니다."]], "ph": [[["한겨레는", "일본이 비핵 3원칙을 허물고 있다며", "향후 움직임을 주시해야 한다고 말합니다."], ["일본 정부는", "긴급사태 때 핵무기를 탑재한 미군 함정의 기항을", "허용하는 쪽으로 '반입하지 않는다'는 원칙을 완화하고,"], ["방위비를 GDP 3%대로 늘리며", "핵잠수함 보유도 검토할 예정입니다."], ["신문은 일본 안에서도", "예외가 점점 넓어지고", "일본 외교의 신뢰가", "무너질 수 있다는 우려가 나온다는 점을", "근거로 듭니다."], ["역사 문제를 해결하지 못한 일본의 군비", "확장을 경계할 수밖에 없다며,", "내년 1월 한일 정상회담에서", "우려를 분명히 전하라고 주문했습니다."]], [["다른 사설에서는", "출범 1년을 맞은 국민성장펀드의 대기업·반도체 쏠림을", "바로잡아야 한다고 요구합니다."], ["펀드는 올해 32조4천억원을 승인해 연간 목표를 넘겼지만,"], ["반도체와 인공지능이 전체 지원의 37%를", "차지하고 저리대출의 81.6%가 대기업에 돌아갔다는 것입니다."], ["현금만 214조원을 쌓아", "둔 삼성전자가 승인액의 20%만 인출했다는 점을 들어,"], ["정책자금 없이도 투자할 수 있는 기업에", "저리 자금을 대면 절실한 기업의 몫이 줄어든다고 지적합니다."], ["내년에 지원 대상을 넓히겠다는 금융위 계획은", "방향은 옳지만 계획에", "그쳐서는 안 되며,", "중소·벤처기업과 지역의 몫을 늘려야 한다고 강조했습니다."]], [["여기까지 오늘자 사설브리핑 이었습니다."]]]}], "audio": [{"id": "jian", "label": "지안", "file": "audio/jian-20261212.mp3", "dur": 561.7, "t": [0.0, 3.33, 7.6, 18.7, 26.8, 31.61, 38.57, 45.24, 49.8, 60.43, 63.98, 74.23, 81.93, 90.58, 98.48, 108.82, 111.93, 120.86, 127.14, 138.65, 148.8, 151.35, 161.12, 169.2, 178.09, 185.6, 191.38, 200.52, 208.27, 215.56, 221.13, 228.0, 235.54, 247.24, 257.61, 263.92, 273.36, 281.65, 290.89, 302.73, 309.55, 322.88, 331.57, 341.66, 349.02, 353.66, 359.47, 368.35, 375.73, 381.66, 388.09, 399.38, 408.41, 415.57, 422.24, 429.2, 440.55, 449.38, 454.5, 461.53, 469.54, 475.95, 484.48, 489.94, 498.64, 508.92, 516.72, 521.85, 531.31, 538.17, 545.83, 557.95]}, {"id": "yuna", "label": "유나", "file": "audio/yuna-20261212.mp3", "dur": 590.7, "t": [0.0, 3.52, 8.11, 19.07, 27.46, 32.07, 39.34, 46.48, 51.02, 61.34, 65.0, 75.58, 83.5, 92.24, 100.89, 112.13, 115.34, 124.93, 131.67, 144.46, 155.15, 157.8, 167.73, 176.52, 185.47, 193.81, 199.88, 208.92, 217.61, 224.98, 230.5, 237.88, 245.99, 258.59, 269.95, 277.39, 287.32, 295.91, 305.79, 317.96, 324.81, 337.42, 346.67, 357.54, 365.0, 369.69, 375.67, 385.01, 392.79, 399.19, 405.98, 418.48, 428.17, 436.45, 443.77, 451.35, 463.98, 473.26, 478.51, 485.88, 494.39, 501.09, 510.27, 516.08, 525.37, 536.42, 544.63, 550.02, 559.72, 567.05, 574.79, 586.75]}]};
+
+/* ---------- 오늘 것만 보인다 ----------
+   새벽 작업은 월~토에만 돈다. 그래서 이 페이지가 스스로 날짜를 견줘,
+   오늘 치가 아니면 본문을 감춘다. 날짜는 한국 시간 기준이다. */
+const _q = new URLSearchParams(location.search).get('today');      // 확인용: ?today=2026-12-13
+const _k = _q ? new Date(_q + 'T00:00:00Z') : new Date(Date.now() + 9 * 3600e3);
+const TODAY = _k.toISOString().slice(0, 10), SUNDAY = _k.getUTCDay() === 0;
+const REST = DATA.date !== TODAY;
+
+/* ---------- 머리 ---------- */
+const NUM = ['', '한', '두', '세', '네', '다섯', '여섯', '일곱'];
+const papers = DATA.sections.map(s => s.title).filter(t => t && t !== '오늘의 의제');
+const dm = DATA.dateLabel.match(/(\d+)월 (\d+)일 (.)요일/);
+const chars = DATA.sections.reduce((a, s) => a + s.paras.reduce((b, p) => b + p.join('').length, 0), 0);
+const _saved = (DATA.audio || []).find(a => a.id === localStorage.getItem('briefing:voice')) || (DATA.audio || [])[0];
+const mins = Math.max(1, Math.round(_saved ? _saved.dur / 60 : chars / 6.7 / 60));
+document.getElementById('h1').textContent =
+  (dm ? dm[1] + '월 ' + dm[2] + '일 ' + dm[3] + '요일' : DATA.dateLabel) +
+  ' : ' + (NUM[papers.length] || papers.length) + ' 신문이 말한 사설 ' + DATA.count + '편';
+if (REST) document.getElementById('h1').textContent = SUNDAY ? '오늘의 사설은 쉽니다' : '오늘의 사설 브리핑을 준비하고 있습니다';
+document.getElementById('tab2').textContent = '사설 ' + DATA.count + '편';
+document.getElementById('papers').textContent = papers.map(p => p.replace(/신문$|일보$/, '')).join(' · ');
+document.getElementById('mins').textContent = mins + '분';
+document.getElementById('date').textContent = DATA.date.replace(/-/g, '.');
+if (REST) {
+  document.body.classList.add('rest');
+  document.title = '사설 브리핑';
+  DATA.sections = [];
+}
+document.getElementById('bio').textContent = REST ? (SUNDAY
+  ? '일요일에는 신문 사설이 발행되지 않습니다. 월요일 아침에 다시 만나요.'
+  : '오늘 치 브리핑이 아직 올라오지 않았습니다. 잠시 뒤 다시 열어 주세요.') :
+  papers.join('·') + '의 오늘자 사설을 신문·이슈·주장·근거가 드러나게 간추린 브리핑입니다. ' +
+  '아래 재생을 누르면 읽어 주고, 문장을 누르면 그 자리부터 읽습니다. 듣는 데 약 ' + mins + '분.';
+
+/* ---------- 본문 그리기 ---------- */
+const TINT = { '오늘의 의제': '#FFD9CF', '경향신문': '#CDEBD8', '동아일보': '#CFE3F7',
+               '조선일보': '#F7E3B5', '중앙일보': '#E3D5F5', '한겨레신문': '#CFEDEE' };
+const doc = document.getElementById('doc');
+let sents = [];
+for (const sec of DATA.sections) {
+  const title = sec.title || '브리핑';
+  const spk = document.createElement('div'); spk.className = 'spk';
+  const av = document.createElement('span'); av.className = 'av';
+  av.textContent = title === '오늘의 의제' ? '의' : title.charAt(0);
+  av.style.background = TINT[title] || '#EEE';
+  const ln = document.createElement('span'); ln.className = 'ln';
+  spk.appendChild(av); spk.appendChild(ln); doc.appendChild(spk);
+
+  const body = document.createElement('div'); body.className = 'body';
+  const who = document.createElement('p'); who.className = 'who'; who.textContent = title;
+  body.appendChild(who);
+  sec.paras.forEach((para, pi) => {
+    const p = document.createElement('p'); p.className = 't';
+    para.forEach((t, si) => {
+      const sp = document.createElement('span');
+      sp.className = 's'; sp.dataset.i = sents.length;
+      const phs = (sec.ph && sec.ph[pi] && sec.ph[pi][si]) || [t];
+      for (const x of phs) { const e = document.createElement('span'); e.className = 'ph'; e.textContent = x; sp.appendChild(e); }
+      sp.onclick = () => seekTo(+sp.dataset.i);
+      p.appendChild(sp);
+      sents.push({ text: t, el: sp });
+    });
+    body.appendChild(p);
+  });
+  doc.appendChild(body);
+}
+
+/* ---------- 재생 ----------
+   미리 구워 둔 음성 파일(mp3)을 튼다. 브라우저 음성(speechSynthesis)은 쓰지 않는다.
+   문장마다 시작 시각(t)이 있어, 읽는 문장을 칠하고 누른 문장부터 들을 수 있다. */
+const A = REST ? [] : (DATA.audio || []);
+const au = new Audio(); au.preload = 'metadata';
+const btn = document.getElementById('play');
+const warn = document.getElementById('warn');
+const rateSel = document.getElementById('rate');
+let vi = Math.max(0, A.findIndex(a => a.id === localStorage.getItem('briefing:voice')));
+let idx = +(localStorage.getItem(DATA.key + ':pos') || 0);
+if (idx >= sents.length) idx = 0;
+let playing = false, pendingSeek = null;
+
+const fmt = s => { s = Math.max(0, Math.floor(s)); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+const T = () => A[vi].t;
+
+function setBtn() {
+  btn.textContent = playing ? '❚❚ 멈춤' : '▶ 재생';
+  btn.dataset.ic = playing ? '❚❚' : '▶';
+}
+function mark(i, scroll = true) {
+  sents.forEach(s => s.el.classList.remove('on'));
+  const s = sents[i]; if (!s) return;
+  s.el.classList.add('on');
+  const r = s.el.getBoundingClientRect();
+  if (scroll && (r.top < 140 || r.bottom > innerHeight - 90)) s.el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  localStorage.setItem(DATA.key + ':pos', i);
+}
+function showTime() {
+  const d = A[vi].dur, c = Math.min(au.currentTime || T()[idx] || 0, d);
+  document.getElementById('pos').textContent = fmt(c) + ' / ' + fmt(d);
+  document.getElementById('pbar').style.width = (c / d * 100) + '%';
+}
+function seekTo(i) {
+  idx = Math.max(0, Math.min(sents.length - 1, i));
+  const t = T()[idx] + 0.01;
+  if (au.readyState >= 1) au.currentTime = t; else pendingSeek = t;
+  mark(idx); showTime();
+}
+function loadVoice(keepPlaying) {
+  pendingSeek = T()[idx] + 0.01;
+  au.src = A[vi].file;
+  au.load();
+  if (keepPlaying) au.play().catch(() => {});
+  document.getElementById('vnow').textContent = A[vi].label;
+  drawPicks();
+}
+function drawPicks() {
+  const box = document.getElementById('vpick'); box.innerHTML = '';
+  if (A.length < 2) return;
+  const lb = document.createElement('span'); lb.className = 'lb'; lb.textContent = '성우'; box.appendChild(lb);
+  A.forEach((a, i) => {
+    const b = document.createElement('button');
+    b.className = 'vp' + (i === vi ? ' sel' : ''); b.textContent = a.label;
+    b.onclick = () => {
+      if (i === vi) return;
+      vi = i; localStorage.setItem('briefing:voice', a.id);
+      loadVoice(playing);                       // 같은 문장에서 목소리만 바꾼다
+    };
+    box.appendChild(b);
+  });
+}
+
+au.addEventListener('loadedmetadata', () => {
+  au.playbackRate = parseFloat(rateSel.value);
+  if (pendingSeek !== null) { au.currentTime = pendingSeek; pendingSeek = null; }
+  showTime();
+});
+au.addEventListener('timeupdate', () => {
+  const t = T(), c = au.currentTime;
+  let lo = 0, hi = t.length - 1;                // 지금 시각이 속한 문장을 이분 탐색
+  while (lo < hi) { const m = (lo + hi + 1) >> 1; if (t[m] <= c) lo = m; else hi = m - 1; }
+  if (lo !== idx || !sents[lo].el.classList.contains('on')) { idx = lo; mark(idx, playing); }
+  showTime();
+});
+au.addEventListener('play', () => { playing = true; setBtn(); au.playbackRate = parseFloat(rateSel.value); });
+au.addEventListener('pause', () => { playing = false; setBtn(); });
+au.addEventListener('ended', () => {
+  playing = false; setBtn(); idx = 0;
+  localStorage.removeItem(DATA.key + ':pos');
+  sents.forEach(s => s.el.classList.remove('on'));
+  document.getElementById('pos').textContent = '다 들었습니다';
+});
+au.addEventListener('error', () => {
+  if (!au.src) return;
+  warn.textContent = '음성 파일을 불러오지 못했습니다. 새로고침해 주세요.'; warn.classList.add('show');
+});
+
+btn.onclick = () => { if (playing) au.pause(); else au.play().catch(() => {}); };
+document.getElementById('prev').onclick = () => seekTo(idx - 1);
+document.getElementById('next').onclick = () => seekTo(idx + 1);
+rateSel.onchange = e => { localStorage.setItem('briefing:rate', e.target.value); au.playbackRate = parseFloat(e.target.value); };
+const sr = localStorage.getItem('briefing:rate'); if (sr) rateSel.value = sr;
+
+if (A.length) {
+  loadVoice(false);
+  mark(idx, idx > 0); showTime();
+  if ('mediaSession' in navigator) {             // 잠금 화면·이어폰 버튼
+    navigator.mediaSession.metadata = new MediaMetadata({ title: document.getElementById('h1').textContent, artist: '사설 브리핑' });
+    navigator.mediaSession.setActionHandler('play', () => au.play());
+    navigator.mediaSession.setActionHandler('pause', () => au.pause());
+    navigator.mediaSession.setActionHandler('previoustrack', () => seekTo(idx - 1));
+    navigator.mediaSession.setActionHandler('nexttrack', () => seekTo(idx + 1));
+  }
+} else if (!REST) {
+  document.querySelector('.bar').style.display = 'none';   // 음성 파일이 없으면 글만 보인다
+}
+</script>
+</body>
+</html>
